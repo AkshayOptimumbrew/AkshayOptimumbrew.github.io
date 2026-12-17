@@ -12,5 +12,19 @@
         "5B:FE:CC:EC:D1:39:2A:7D:11:BE:1C:91:4E:2E:44:48:F9:5E:33:69:39:6C:1C:D3:5F:BC:CE:A6:9A:3B:58:74"
       ]
     }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.menu.maker",
+      "sha256_cert_fingerprints": [
+        "60:0F:C3:70:6F:E0:49:5D:94:AE:FE:75:63:34:A2:CA:D5:4A:1C:4D:DB:B2:AA:D3:32:72:13:C3:F8:1D:A0:98",
+        "BA:6C:2A:3B:85:8B:5B:80:EE:1A:B8:B0:BA:09:F9:95:5F:5A:5D:B9:78:27:C7:25:24:E3:49:E7:B7:30:CA:80"
+      ]
+    }
   }
 ]
