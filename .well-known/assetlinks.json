@@ -26,5 +26,19 @@
         "BA:6C:2A:3B:85:8B:5B:80:EE:1A:B8:B0:BA:09:F9:95:5F:5A:5D:B9:78:27:C7:25:24:E3:49:E7:B7:30:CA:80"
       ]
     }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.planner.journal",
+      "sha256_cert_fingerprints": [
+        "09:2E:D9:EF:61:5C:99:B2:55:C0:06:2E:C7:57:B4:0E:08:DC:5A:5B:0A:BC:AF:3B:1F:F8:FA:36:CD:31:CD:18",
+        "54:A8:D1:D4:F4:71:BE:F3:44:E4:9A:A1:99:F8:24:70:55:B0:67:D8:3B:75:85:7E:86:42:DA:7C:79:86:BA:4E"
+      ]
+    }
   }
 ]
