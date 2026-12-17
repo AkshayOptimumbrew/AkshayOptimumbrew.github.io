@@ -1,0 +1,16 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.nra.flyermaker",
+      "sha256_cert_fingerprints": [
+        "3C:C5:C3:A9:8F:D7:39:87:E1:8F:85:26:42:FD:7F:21:14:5F:7B:9E:FB:22:D8:6F:2B:FF:6D:29:F7:14:39:DE",
+        "5B:FE:CC:EC:D1:39:2A:7D:11:BE:1C:91:4E:2E:44:48:F9:5E:33:69:39:6C:1C:D3:5F:BC:CE:A6:9A:3B:58:74"
+      ]
+    }
+  }
+]
